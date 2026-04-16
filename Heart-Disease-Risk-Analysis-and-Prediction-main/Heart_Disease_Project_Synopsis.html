@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Synopsis - Heart Disease Risk Analysis and Prediction</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      font-size: 11pt;
+      line-height: 1.45;
+      color: #111;
+    }
+    h1, h2, h3 {
+      color: #111;
+      margin-bottom: 8px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 20pt;
+      margin-top: 28px;
+    }
+    h2 {
+      font-size: 15pt;
+      border-bottom: 1px solid #666;
+      padding-bottom: 4px;
+      margin-top: 18px;
+    }
+    h3 {
+      font-size: 12.5pt;
+      margin-top: 14px;
+    }
+    p {
+      text-align: justify;
+      margin: 6px 0;
+    }
+    ul, ol {
+      margin: 6px 0 8px 20px;
+    }
+    li {
+      margin: 4px 0;
+    }
+    .cover {
+      text-align: center;
+      margin-top: 120px;
+    }
+    .cover p {
+      text-align: center;
+      margin: 10px 0;
+    }
+    .meta {
+      margin-top: 42px;
+      font-size: 11pt;
+    }
+    .small {
+      font-size: 10pt;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 16px 0;
+      font-size: 10.5pt;
+    }
+    th, td {
+      border: 1px solid #444;
+      padding: 6px 7px;
+      vertical-align: top;
+    }
+    th {
+      background: #efefef;
+      text-align: left;
+    }
+    .page-break {
+      page-break-after: always;
+    }
+    .toc li {
+      margin: 5px 0;
+    }
+    .mono {
+      font-family: "Courier New", monospace;
+      font-size: 9.5pt;
+      background: #f7f7f7;
+      border: 1px solid #ccc;
+      padding: 10px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="cover page-break">
+    <h1>Project Synopsis</h1>
+    <p><strong>Heart Disease Risk Analysis and Prediction Using Machine Learning</strong></p>
+    <p>Interactive Analytics Dashboard and Clinical Risk Prediction System</p>
+    <div class="meta">
+      <p>Prepared according to Department of Computer Application Synopsis Guidelines</p>
+      <p>Program: MCA / BCA</p>
+      <p>Project Type: Data Analytics and Machine Learning Based Web Application</p>
+      <p>Technology Stack: Python, Streamlit, Pandas, Plotly, Scikit-learn, XGBoost</p>
+      <p>Dataset Size Used in the Project: 7067 records and 21 attributes</p>
+      <p>Project Team: Individual Student Implementation with Faculty Guidance</p>
+    </div>
+    <p class="small">This synopsis has been prepared for the project repository titled "Heart Disease Risk Analysis and Prediction".</p>
+  </div>
+
+  <h2>Table of Contents</h2>
+  <ol class="toc">
+    <li>Title of the Project</li>
+    <li>Objective and Scope of the Project</li>
+    <li>Resources (Hardware and Software) to be Used</li>
+    <li>Project Schedule Plan</li>
+    <li>Project Team</li>
+    <li>Process Description</li>
+    <li>Contribution of the Student in the Project</li>
+    <li>Conclusion</li>
+  </ol>
+
+  <h2>1. Title of the Project</h2>
+  <p><strong>Heart Disease Risk Analysis and Prediction Using Machine Learning and an Interactive Streamlit Dashboard</strong></p>
+  <p>
+    The proposed system is a healthcare analytics project that studies major cardiovascular risk factors and predicts the probability of heart disease by combining exploratory data analysis with a machine learning model. The system is developed as an interactive dashboard so that clinical indicators, lifestyle patterns, and model-based predictions can be explored in a single application. The title directly reflects the analytical and predictive nature of the work and clearly communicates that the project is not only a reporting tool but also a decision-support system.
+  </p>
+
+  <h2>2. Objective and Scope of the Project</h2>
+  <h3>2.1 Objective</h3>
+  <p>
+    The main objective of this project is to design and develop an intelligent dashboard that can analyze patient health records, visualize the factors associated with cardiovascular disease, and estimate the risk of heart disease for a new user based on medical and lifestyle inputs. The application seeks to convert raw health data into meaningful insights that support early awareness, comparative analysis, and evidence-based interpretation.
+  </p>
+  <p>The specific objectives of the project are as follows:</p>
+  <ul>
+    <li>To preprocess and organize heart-disease-related data into a form suitable for analysis and model training.</li>
+    <li>To perform exploratory data analysis on demographic, clinical, and behavioral attributes such as age, gender, blood pressure, cholesterol, BMI, smoking, exercise, alcohol use, diabetes, sleep hours, and stress level.</li>
+    <li>To create an interactive dashboard where users can apply filters and study patterns in the dataset using charts, comparisons, and summary metrics.</li>
+    <li>To train a machine learning model using medically relevant features so that the system can produce a probability-based risk assessment for heart disease.</li>
+    <li>To provide a user-friendly prediction interface for decision support, awareness, and academic demonstration purposes.</li>
+  </ul>
+
+  <h3>2.2 Scope</h3>
+  <p>
+    The scope of the project covers data preprocessing, feature selection, predictive model construction, visual analytics, and user interaction in a single web-based environment. The system is intended for academic learning, demonstration of machine learning concepts, and health-data exploration. It can be used by students, faculty members, and analysts who want to understand which variables are commonly linked to cardiovascular risk and how predictive analytics can be applied in healthcare.
+  </p>
+  <p>
+    The application focuses on the analytical interpretation of a structured dataset rather than live hospital integration. Therefore, it does not replace clinical diagnosis, electronic health records, or physician judgment. Instead, it functions as an educational and analytical system that demonstrates how risk indicators can be processed and presented in a practical software solution.
+  </p>
+
+  <h3>2.3 Problem Statement</h3>
+  <p>
+    Heart disease remains one of the most important public health concerns. Many patients exhibit multiple warning signs such as hypertension, poor lipid profile, smoking behavior, diabetes, obesity, stress, and poor sleep. However, interpreting these factors together can be difficult when data is scattered or manually reviewed. A static spreadsheet does not provide enough support for comparative analysis or quick risk estimation. There is a need for a compact and interactive system that can summarize the dataset, reveal hidden trends, and generate a probable heart-disease risk score through a trained machine learning model.
+  </p>
+
+  <h3>2.4 Expected End Users and Benefits</h3>
+  <ul>
+    <li>Students can use the system to understand healthcare data analytics, model training, and dashboard development.</li>
+    <li>Faculty members can use it as a demonstration of applied machine learning in a socially relevant domain.</li>
+    <li>Health-data researchers can use it to observe patterns among risk factors within the selected dataset.</li>
+    <li>General users can experiment with the prediction interface to gain awareness of common cardiovascular risk indicators.</li>
+  </ul>
+  <p>
+    The final outcome is a responsive analytical dashboard that turns a large health dataset into visual summaries and interpretable predictions. This helps the end user move from raw numbers to actionable understanding.
+  </p>
+
+  <h2>3. Resources (Hardware and Software) to be Used</h2>
+  <h3>3.1 Hardware Requirements</h3>
+  <table>
+    <tr><th>Resource</th><th>Specification</th><th>Purpose</th></tr>
+    <tr><td>Processor</td><td>Intel Core i5 or equivalent and above</td><td>Data preprocessing, model training, and dashboard execution</td></tr>
+    <tr><td>RAM</td><td>8 GB minimum, 16 GB recommended</td><td>Smooth handling of Python libraries, charts, and in-memory model operations</td></tr>
+    <tr><td>Storage</td><td>At least 5 GB free disk space</td><td>Virtual environment, dataset files, libraries, and project artifacts</td></tr>
+    <tr><td>Display</td><td>1366 x 768 or higher</td><td>Comfortable use of the dashboard and multiple visualizations</td></tr>
+    <tr><td>Network</td><td>Optional local network or internet</td><td>Dependency installation and demonstration through localhost</td></tr>
+  </table>
+
+  <h3>3.2 Software Requirements</h3>
+  <table>
+    <tr><th>Software / Tool</th><th>Version / Type</th><th>Role in the Project</th></tr>
+    <tr><td>Operating System</td><td>Windows 10/11 or equivalent</td><td>Development and execution platform</td></tr>
+    <tr><td>Python</td><td>Python 3.x</td><td>Core programming language for preprocessing, modeling, and app logic</td></tr>
+    <tr><td>Streamlit</td><td>Web application framework</td><td>Interactive dashboard and prediction interface</td></tr>
+    <tr><td>Pandas and NumPy</td><td>Data analysis libraries</td><td>Data loading, cleaning, transformation, and numerical operations</td></tr>
+    <tr><td>Scikit-learn</td><td>Machine learning library</td><td>Data splitting, scaling, evaluation, and auxiliary model support</td></tr>
+    <tr><td>XGBoost</td><td>Ensemble learning library</td><td>Primary classification model for heart-disease prediction</td></tr>
+    <tr><td>Plotly, Matplotlib, Seaborn</td><td>Visualization libraries</td><td>Interactive and statistical chart generation</td></tr>
+    <tr><td>Code Editor / IDE</td><td>VS Code or equivalent</td><td>Development, debugging, and project management</td></tr>
+  </table>
+
+  <h3>3.3 Data Resources</h3>
+  <p>
+    The project uses a structured CSV dataset containing 7067 records and 21 attributes. The fields include age, gender, blood pressure, cholesterol level, exercise habits, smoking, family heart disease history, diabetes, BMI, HDL and LDL related flags, alcohol consumption, stress level, sleep hours, and the final target column that indicates heart disease status. A preprocessing script is included to standardize and prepare the dataset for the Streamlit application.
+  </p>
+
+  <h2>4. Project Schedule Plan</h2>
+  <p>
+    The project schedule is planned over a 12-week academic cycle. The schedule starts from problem identification and literature understanding, continues through preprocessing and model development, and ends with testing, documentation, and final presentation. The plan below serves the same purpose as a Gantt chart by mapping each activity against the proposed timeline.
+  </p>
+  <table>
+    <tr>
+      <th>Activity</th>
+      <th>W1</th><th>W2</th><th>W3</th><th>W4</th><th>W5</th><th>W6</th>
+      <th>W7</th><th>W8</th><th>W9</th><th>W10</th><th>W11</th><th>W12</th>
+    </tr>
+    <tr><td>Topic finalization and requirement study</td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Dataset study and literature review</td><td></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Data cleaning and preprocessing</td><td></td><td></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Feature analysis and selection</td><td></td><td></td><td></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Model design and training</td><td></td><td></td><td></td><td></td><td>Yes</td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Dashboard UI development</td><td></td><td></td><td></td><td></td><td></td><td>Yes</td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Visualization integration and filtering logic</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Yes</td><td>Yes</td><td>Yes</td><td></td><td></td><td></td></tr>
+    <tr><td>Prediction module integration</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td></tr>
+    <tr><td>Testing and performance validation</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Yes</td><td>Yes</td><td></td><td></td></tr>
+    <tr><td>Documentation and synopsis/report writing</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Yes</td><td>Yes</td><td></td></tr>
+    <tr><td>Final review and presentation</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Yes</td><td>Yes</td></tr>
+  </table>
+  <p>
+    The schedule plan is realistic for a semester project because it distributes the effort among analysis, implementation, and documentation phases. It also reserves time for testing and refinement before final submission.
+  </p>
+
+  <h2>5. Project Team</h2>
+  <p>
+    This project can be executed either as an individual academic project or as a small guided team project. For the current implementation, the structure is presented as an individual student project under faculty guidance. The team allocation below identifies the modules handled and the academic support involved in the completion of the work.
+  </p>
+  <table>
+    <tr><th>Team Member</th><th>Role</th><th>Modules / Responsibility Covered</th></tr>
+    <tr><td>Student Developer</td><td>Primary Implementer</td><td>Problem analysis, data preprocessing, feature selection, model training, dashboard development, prediction module, testing, documentation</td></tr>
+    <tr><td>Project Guide</td><td>Academic Supervisor</td><td>Requirement validation, review of methodology, evaluation of progress, feedback on report quality and final presentation</td></tr>
+  </table>
+  <p>
+    If the project is submitted in team form, the same functional modules can be distributed across group members as preprocessing, visual analytics, machine learning, and documentation. However, in the present synopsis the project is treated as an integrated effort completed by the student with regular guidance.
+  </p>
+
+  <h2>6. Process Description</h2>
+  <h3>6.1 Overview of the Proposed System</h3>
+  <p>
+    The proposed system follows a complete analytical workflow: data collection, preprocessing, feature transformation, model training, dashboard generation, and prediction. The application is implemented in Python and executed through Streamlit, which allows the user to view visual analytics and interact with the prediction form through a browser-based interface. The process is modular, which makes the system easy to understand, maintain, and extend.
+  </p>
+
+  <h3>6.2 Existing System Limitations</h3>
+  <p>
+    In many academic or manual analysis settings, disease-related data is stored in static spreadsheets or reports. Such methods are limited because they do not support dynamic filtering, comparative trend analysis, or probability-driven prediction. Users often have to inspect columns manually, and important relationships between variables may remain unnoticed. Static systems also do not support a direct what-if analysis where a user can change health parameters and immediately observe the impact on predicted risk.
+  </p>
+
+  <h3>6.3 Proposed System Modules</h3>
+  <table>
+    <tr><th>Module</th><th>Description</th></tr>
+    <tr><td>Data Loading Module</td><td>Loads the cleaned CSV dataset into memory and prepares copies for analysis and display.</td></tr>
+    <tr><td>Preprocessing Module</td><td>Handles cleaning, renaming of columns, missing-value treatment, and encoding of categorical values when required.</td></tr>
+    <tr><td>Filtering Module</td><td>Allows users to filter records by gender, smoking, diabetes, exercise habits, alcohol consumption, and age range.</td></tr>
+    <tr><td>Visualization Module</td><td>Produces bar charts, histograms, line charts, pie charts, treemaps, scatter plots, heatmaps, box plots, and other analytical views.</td></tr>
+    <tr><td>Model Training Module</td><td>Builds an XGBoost classifier using selected medical and lifestyle features after train-test split and standard scaling.</td></tr>
+    <tr><td>Prediction Module</td><td>Takes user-entered health indicators and returns healthy vs disease probabilities with an interpretable gauge and guidance.</td></tr>
+    <tr><td>Evaluation Module</td><td>Computes model accuracy and helps compare predicted performance against test data.</td></tr>
+  </table>
+
+  <h3>6.4 Process Flow</h3>
+  <div class="mono">Dataset Collection
+    ->
+Data Cleaning and Standardization
+    ->
+Feature Selection and Numerical Preparation
+    ->
+Train-Test Split and Scaling
+    ->
+XGBoost Model Training
+    ->
+Interactive Dashboard Generation
+    ->
+User Filters and Visual Exploration
+    ->
+Manual User Input for Risk Prediction
+    ->
+Probability Output and Recommendation Display</div>
+
+  <h3>6.5 Functional Working of the Application</h3>
+  <p>
+    When the application starts, it first loads the heart dataset and stores a numerical version for machine learning and a human-readable version for visual presentation. Readable labels are mapped for attributes such as gender, smoking, diabetes, exercise habits, and alcohol consumption so that the dashboard remains understandable to the end user. Once the data is loaded, the dashboard computes key performance indicators such as total records, number of heart disease cases, average age, and model accuracy.
+  </p>
+  <p>
+    In the analysis part of the system, the user can apply filters from the sidebar. These filters dynamically update all charts and metrics. As a result, the dashboard supports segmented analysis, for example comparing risk among smokers and non-smokers, identifying age trends, or observing the relationship between cholesterol and blood pressure. The visual design provides multiple chart families so that both categorical and numerical relationships can be studied.
+  </p>
+  <p>
+    In the prediction part of the application, the user enters personal, clinical, lifestyle, and blood-marker values. These inputs are assembled into the exact feature order expected by the trained model. The values are scaled using the saved standard scaler and then passed into the XGBoost classifier. The model returns both the predicted class and class probabilities. The system then displays the healthy probability, disease probability, a gauge chart, and a recommendation block. This approach improves interpretability compared with a simple yes/no label.
+  </p>
+
+  <h3>6.6 Use Case Perspective</h3>
+  <ul>
+    <li>User opens the dashboard on a local server or deployed environment.</li>
+    <li>User explores KPIs and interactive charts to understand the dataset.</li>
+    <li>User filters the data by lifestyle or health conditions to perform comparative analysis.</li>
+    <li>User navigates to the AI Prediction tab and enters medical values.</li>
+    <li>System processes the inputs through the trained model.</li>
+    <li>System returns disease probability and associated recommendations.</li>
+  </ul>
+
+  <h3>6.7 Important Features Used in Prediction</h3>
+  <p>
+    The prediction model emphasizes clinically meaningful factors. The major features used include age, blood pressure, cholesterol level, BMI, exercise habits, smoking, diabetes, family history of heart disease, stress level, sleep hours, alcohol consumption, high blood pressure diagnosis, low HDL cholesterol, and high LDL cholesterol. These features were selected because they represent a broad combination of demographic, behavioral, and biomedical risk signals.
+  </p>
+
+  <h3>6.8 Testing and Validation</h3>
+  <p>
+    The model is trained on a training subset after applying a train-test split. Standard scaling is used to normalize the numerical feature space before fitting the classifier. The predicted results on the test set are compared with actual labels to measure accuracy. In addition to model evaluation, the dashboard is tested functionally by checking user filters, chart rendering, and prediction outputs. This ensures that the system is both computationally correct and practically usable.
+  </p>
+
+  <h3>6.9 Advantages of the Proposed System</h3>
+  <ul>
+    <li>Combines analytics and prediction in one interface.</li>
+    <li>Supports interactive exploration instead of static reporting.</li>
+    <li>Uses multiple clinical and lifestyle variables for balanced assessment.</li>
+    <li>Provides probability output for more informative interpretation.</li>
+    <li>Can be extended with deployment, database integration, or additional models in future.</li>
+  </ul>
+
+  <h2>7. Contribution of the Student in the Project</h2>
+  <p>
+    The student contribution in this project is substantial and covers the complete software development cycle from requirement understanding to final implementation. The student is responsible for selecting the problem domain, preparing the dataset, designing the software flow, integrating the model, and creating the final user-facing dashboard. The work demonstrates both technical implementation and analytical interpretation.
+  </p>
+  <table>
+    <tr><th>Student Contribution Area</th><th>Work Performed</th></tr>
+    <tr><td>Requirement Study</td><td>Identified the need for a heart-disease analytics and prediction system and studied the expected outcomes of a healthcare-focused dashboard.</td></tr>
+    <tr><td>Dataset Handling</td><td>Examined the dataset structure, understood the meaning of features, and used preprocessing for cleaning and encoding.</td></tr>
+    <tr><td>Model Design</td><td>Selected medically relevant features, used train-test split and scaling, and integrated an XGBoost classifier for prediction.</td></tr>
+    <tr><td>Dashboard Development</td><td>Built the Streamlit application, designed multiple analysis tabs, and connected filters with live charts.</td></tr>
+    <tr><td>Prediction Interface</td><td>Created the form-based input interface, linked it with the trained model, and displayed interpretable probability outputs and recommendations.</td></tr>
+    <tr><td>Testing and Validation</td><td>Checked the correctness of charts, filters, model execution, and local deployment through the browser.</td></tr>
+    <tr><td>Documentation</td><td>Prepared synopsis content, explained modules, summarized methodology, and organized the work for academic presentation.</td></tr>
+  </table>
+  <p>
+    From an academic perspective, the student contribution shows understanding of data science, software engineering, visualization design, and applied machine learning. The student has not only written code but also transformed the project into a usable system where insights and predictions are available through a coherent interface.
+  </p>
+
+  <h2>8. Conclusion</h2>
+  <p>
+    The proposed project, "Heart Disease Risk Analysis and Prediction Using Machine Learning", presents a practical and relevant application of data analytics in the healthcare domain. The system successfully combines a structured dataset, exploratory visual analysis, and a machine learning model to create a meaningful academic software solution. By integrating chart-based exploration with a probability-driven prediction module, the application demonstrates how health data can be converted into decision-support information.
+  </p>
+  <p>
+    The main achievement of the project lies in its balanced design. It is not restricted to model training alone and it is not limited to visual analysis alone. Instead, it connects both areas to give users a clearer view of the data as well as a predictive outcome. The project also stands out because it includes interactive filters, multi-tab visualizations, a feature-based risk calculator, and recommendation-oriented output. These elements increase the educational value of the software and make the system more effective as a project submission.
+  </p>
+  <p>
+    In future work, the same platform can be enhanced by adding larger datasets, real-time clinical inputs, model comparison dashboards, database storage, authentication, report export, or deployment to a cloud environment. Even in its current form, however, the project demonstrates innovation, relevance, and sound implementation. It is therefore suitable as a semester project synopsis and as a foundation for the final project report and presentation.
+  </p>
+
+  <h3>References (Optional Academic Support)</h3>
+  <ul>
+    <li>Python documentation and scientific computing ecosystem for data analysis.</li>
+    <li>Streamlit framework for rapid dashboard development.</li>
+    <li>Scikit-learn and XGBoost documentation for machine learning implementation.</li>
+    <li>Standard academic resources related to heart disease risk factors and predictive analytics.</li>
+  </ul>
+</body>
+</html>
